@@ -6,7 +6,7 @@
 
 ## PARTE 1 - Captura de sinal
 
-<img src="https://github.com/user-attachments/assets/d9f52516-ae66-4272-9b49-30f0989831b0" alt="im1" width="300"><br>
+<img src="![Image](https://github.com/user-attachments/assets/1c3c591a-36ee-45d3-b736-98247aff1dfa)" alt="im1" width="300"><br>
 
 * A primeira etapa para a transmissão de um sinal infravermelho (IR) consiste em decodificar o sinal original. Para realizar essa captura, foi montado um circuito com um microcontrolador ESP32 conectado a um receptor IR.
 
